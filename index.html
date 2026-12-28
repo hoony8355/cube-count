@@ -418,13 +418,13 @@ function correct(){
  var now=Date.now();
  if(S.mode==='attack'){
   var r=S.run;r.recs.push({t:(now-S.qStart)/1000,w:S.wrongQ});S.busy=true;
-  $('cvWrap').classList.add('ok');setMsg('⭕ 정답! '+S.cur.total+'개','ok');
+  $('cvWrap').classList.remove('bad');$('cvWrap').classList.add('ok');setMsg('⭕ 정답! '+S.cur.total+'개','ok');
   if(r.idx>=9){r.end=now;finishRun();return}
   r.idx++;updHud();
   setTimeout(function(){if(S.run===r&&S.mode==='attack')newQuestion()},TEST?30:380);
  }else{
   S.solved=true;S.qEnd=now;S.streak++;ST.solved++;if(S.streak>ST.bestStreak)ST.bestStreak=S.streak;markDay();save();renderStats();
-  $('cvWrap').classList.add('ok');setMsg('⭕ 정답! '+S.cur.total+'개 · '+fmtT((now-S.qStart)/1000)+'초'+(S.wrongQ?' (오답 '+S.wrongQ+'번)':''),'ok');
+  $('cvWrap').classList.remove('bad');$('cvWrap').classList.add('ok');setMsg('⭕ 정답! '+S.cur.total+'개 · '+fmtT((now-S.qStart)/1000)+'초'+(S.wrongQ?' (오답 '+S.wrongQ+'번)':''),'ok');
   $('revealTxt').textContent='기둥 높이를 큰 순서로 더하면 '+breakdown(S.cur);$('revealBox').style.display='';$('nextBtn').style.display='';
   S.lockUntil=0;updLock();updHud();draw();
  }
