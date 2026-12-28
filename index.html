@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>큐브 세기 게임 - 데블스 플랜 시즌3 큐브 세기 해보기 | 무료 온라인 랭킹</title>
+<meta name="description" content="넷플릭스 데블스 플랜 시즌3(데드 어게인)에 나온 큐브 세기 게임 규칙을 바탕으로 만든 비공식 팬 게임. 쌓인 큐브 개수를 맞히는 연습, 10문제 타임어택, 오답 20초 잠금과 랭킹을 무료로 즐겨보세요.">
+<meta name="keywords" content="큐브 세기, 큐브 세기 게임, 데블스 플랜 시즌3, 데블스 플랜 큐브 세기, 데블스 플랜 데드 어게인, 쌓기나무 세기, 두뇌 게임, 무료 웹게임">
+<link rel="canonical" href="https://hoony8355.github.io/cube-count/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="큐브 세기 - 데블스 플랜 시즌3 큐브 세기 게임 해보기">
+<meta property="og:description" content="쌓인 큐브가 몇 개인지 가장 빨리 맞혀 보세요. 오답이면 20초 잠금! 10문제 타임어택과 랭킹.">
+<meta property="og:url" content="https://hoony8355.github.io/cube-count/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="큐브 세기">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://hoony8355.github.io/cube-count/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#2f7df6">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="큐브 세기 - 데블스 플랜 시즌3 큐브 세기 게임 해보기">
+<meta name="twitter:description" content="쌓인 큐브가 몇 개인지 가장 빨리 맞혀 보세요. 10문제 타임어택과 랭킹.">
+<meta name="twitter:image" content="https://hoony8355.github.io/cube-count/og.jpg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":["WebApplication","Game"],"name":"큐브 세기","alternateName":"데블스 플랜 시즌3 큐브 세기 게임","description":"넷플릭스 데블스 플랜 시즌3(데드 어게인)에 나온 큐브 세기 게임 규칙을 바탕으로 만든 비공식 팬 게임. 쌓인 큐브 개수를 맞히는 연습, 10문제 타임어택, 오답 20초 잠금과 랭킹을 무료로 즐겨보세요.","url":"https://hoony8355.github.io/cube-count/","inLanguage":"ko","genre":["퍼즐","두뇌 게임","암산"],"operatingSystem":"Web","applicationCategory":"GameApplication","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"}}
+</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"큐브 세기는 어떤 게임인가요?","acceptedAnswer":{"@type":"Answer","text":"쌓여 있는 큐브 더미의 그림을 보고 큐브가 모두 몇 개인지 맞히는 암산 게임입니다. 눈에 보이는 면만 세면 안 되고, 윗면 아래에 숨어 있는 큐브까지 추리해서 더해야 합니다. 이 사이트는 넷플릭스 데블스 플랜 시즌3에 나온 큐브 세기 규칙을 바탕으로 만든 비공식 팬 게임입니다."}},{"@type":"Question","name":"방송에 나온 문제와 같은 문제인가요?","acceptedAnswer":{"@type":"Answer","text":"아닙니다. 방송에 나온 문제 그림은 이 사이트와 관계가 없고, 여기 나오는 모든 문제는 접속할 때마다 프로그램이 새로 만든 것입니다. 방송 규칙 중 오답을 내면 20초 동안 답을 낼 수 없다는 점과 빨리 맞힐수록 앞선다는 점만 가져왔습니다."}},{"@type":"Question","name":"눈에 보이지 않는 큐브는 어떻게 세나요?","acceptedAnswer":{"@type":"Answer","text":"이 사이트의 문제는 큐브가 공중에 떠 있지 않고 속이 비어 있지 않으며, 보는 쪽으로 올수록 낮아지는 계단 모양입니다. 그래서 모든 기둥의 윗면이 보이고, 윗면이 보이는 기둥은 바닥까지 큐브가 꽉 차 있다고 보면 됩니다. 기둥마다 층수를 세어 모두 더하면 정답입니다."}},{"@type":"Question","name":"오답 20초 잠금은 연습 모드에도 적용되나요?","acceptedAnswer":{"@type":"Answer","text":"타임어택에서는 항상 적용되고, 잠금 시간도 총 기록에 포함됩니다. 연습 모드에서는 기본적으로 꺼져 있으며, 방송처럼 해 보고 싶으면 옵션을 켜면 됩니다."}},{"@type":"Question","name":"랭킹은 어떻게 매겨지나요?","acceptedAnswer":{"@type":"Answer","text":"랭킹전 10문제를 모두 맞힌 총 시간이 짧을수록 상위입니다. 총 시간에는 오답 뒤 잠금 시간이 그대로 포함됩니다. 오늘, 이번 주, 전체 랭킹이 있고 같은 닉네임은 가장 좋은 기록만 표시됩니다."}},{"@type":"Question","name":"난이도별 큐브 개수는 어떻게 되나요?","acceptedAnswer":{"@type":"Answer","text":"쉬움은 8개에서 15개, 보통은 15개에서 30개, 어려움은 30개에서 50개입니다. 어려울수록 바닥 판이 넓고 계단의 단 수가 많아져서 한 문제에 걸리는 시간도 길어집니다."}},{"@type":"Question","name":"정답이 하나로 정해지는 문제만 나오나요?","acceptedAnswer":{"@type":"Answer","text":"네. 모든 기둥의 윗면이 가려지지 않도록 문제를 만들기 때문에 화면만 보고 추리한 개수가 하나로 정해집니다. 개발 중에는 작은 판의 모든 높이 조합을 대조해서 같은 그림이 서로 다른 정답을 갖지 않는지 점검했습니다."}},{"@type":"Question","name":"넷플릭스 공식 사이트인가요?","acceptedAnswer":{"@type":"Answer","text":"아닙니다. 넷플릭스와 데블스 플랜 제작진과 관계없는 개인이 만든 비공식 팬 사이트입니다. 방송 화면, 로고, 출연자 사진은 사용하지 않았고 그래픽과 문구는 모두 직접 만들었습니다."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://hoony8355.github.io/"},{"@type":"ListItem","position":2,"name":"큐브 세기","item":"https://hoony8355.github.io/cube-count/"}]}]}</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8240152082486968" crossorigin="anonymous"></script>
+<script src="https://hoony8355.github.io/site-hub/hubkit.js"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-H78FYYLN2B"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
+gtag('js',new Date());gtag('config','G-H78FYYLN2B');
+</script>
+<style>
+:root{--bg:#f3f7fc;--fg:#18263a;--card:#fff;--line:#d5dfec;--accent:#2f7df6;--muted:#6a7b92;--ok:#1f9d55;--err:#d93b3b}
+body.dark{--bg:#0f1622;--fg:#e6edf7;--card:#182233;--line:#2b3a52;--accent:#5b9bff;--muted:#93a4bd;--ok:#4cd08a;--err:#ff6b6b}
+*{box-sizing:border-box}
+html{overflow-x:hidden}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:'Segoe UI','Apple SD Gothic Neo','Malgun Gothic',sans-serif;line-height:1.7;transition:background .25s,color .25s;overflow-x:hidden}
+header,main,footer{max-width:640px;margin:0 auto;padding:0 14px}
+header{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;padding-top:14px}
+h1{font-size:1.3rem;margin:0;line-height:1.35}
+h2{font-size:1.18rem;margin:0 0 .5rem}
+h3{font-size:1.02rem;margin:1.1rem 0 .3rem}
+.sub{color:var(--muted);margin:.25rem 0 .7rem;font-size:.92rem}
+button{font:inherit;cursor:pointer;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:10px;padding:.45rem .8rem;touch-action:manipulation}
+button:hover{border-color:var(--accent)}
+button.primary{background:var(--accent);color:#fff;border-color:var(--accent);font-weight:700}
+button:disabled{opacity:.45;cursor:default}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;margin:1rem 0}
+.card ul,.card ol{padding-left:1.2rem;margin:.4rem 0}
+#game{padding:.8rem .8rem 1rem}
+.tabs,.chips{display:flex;gap:6px;flex-wrap:wrap;margin:.2rem 0 .5rem}
+.tabs button{flex:1;font-weight:700}
+.tabs button.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+.chips button{flex:1 1 0;min-width:0;padding:.35rem .3rem;font-size:.9rem;line-height:1.25}
+.chips button small{display:block;color:var(--muted);font-size:.72rem}
+.chips button.on{border-color:var(--accent);box-shadow:inset 0 0 0 2px var(--accent);font-weight:700}
+.hud{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:.92rem;margin:.3rem 0}
+#timer{font-variant-numeric:tabular-nums;font-weight:800;font-size:1.25rem}
+#cvWrap{position:relative;width:100%;max-width:520px;margin:0 auto;aspect-ratio:5/4;border-radius:12px;background:var(--bg);border:2px solid var(--line);overflow:hidden;transition:border-color .2s}
+#cvWrap.ok{border-color:var(--ok)}
+#cvWrap.bad{border-color:var(--err);animation:shake .35s}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+#cv{display:block;width:100%;height:100%}
+#veil{position:absolute;inset:0;display:none;flex-direction:column;align-items:center;justify-content:center;gap:.5rem;background:rgba(15,22,34,.72);color:#fff;text-align:center;padding:1rem;backdrop-filter:blur(2px)}
+#veil b{font-size:1.15rem}
+#veil p{margin:0;font-size:.92rem;max-width:30em}
+#count{font-size:3rem;font-weight:800;line-height:1}
+#msg{min-height:1.7em;text-align:center;font-weight:600;margin:.5rem 0 .2rem;font-size:.95rem}
+#msg.ok{color:var(--ok)}#msg.err{color:var(--err)}
+#ans{width:min(100%,260px);margin:.2rem auto;text-align:center;font-size:2.2rem;font-weight:800;border:2px solid var(--line);border-radius:12px;background:var(--bg);font-variant-numeric:tabular-nums;line-height:1.5}
+#ans.empty{color:var(--muted);opacity:.6}
+#lockbar{display:none;max-width:340px;margin:.3rem auto;text-align:center;font-weight:700;color:var(--err);font-size:.92rem}
+#lockbar.on{display:block}
+#lockBar{height:6px;background:var(--line);border-radius:99px;overflow:hidden;margin-top:4px}
+#lockFill{height:100%;background:var(--err);width:100%}
+#pad{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;max-width:340px;margin:.5rem auto 0}
+#pad button{font-size:1.4rem;font-weight:700;padding:.55rem 0;border-radius:12px}
+#pad button.go{background:var(--accent);color:#fff;border-color:var(--accent)}
+#pad.locked{opacity:.4;pointer-events:none}
+.tools{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;align-items:center;margin:.7rem 0 0}
+label.chk{display:inline-flex;align-items:center;gap:6px;font-size:.9rem;color:var(--muted)}
+#revealBox{display:none;text-align:center;font-size:.92rem;background:var(--bg);border-radius:10px;padding:.5rem;margin-top:.6rem;word-break:keep-all}
+.stat{display:flex;justify-content:space-around;margin:.4rem 0;font-size:.9rem;text-align:center;gap:6px}
+.stat b{display:block;font-size:1.2rem}
+.ruleBox{font-size:.92rem;background:var(--bg);border:1px dashed var(--line);border-radius:10px;padding:.6rem .9rem;margin:.9rem 0 0}
+.ruleBox b.t{display:block;margin-bottom:.15rem}
+.ruleBox ol{margin:.2rem 0;padding-left:1.2rem}
+details{border-bottom:1px solid var(--line);padding:.5rem 0}summary{cursor:pointer;font-weight:600}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.55);display:none;align-items:flex-start;justify-content:center;z-index:50;padding:16px;overflow:auto}
+.modal.show{display:flex}
+.modal .box{background:var(--card);border-radius:16px;padding:1.2rem;max-width:400px;width:100%;text-align:center;margin:auto}
+.modal .big{font-size:2.6rem;line-height:1.2}
+.emo{font-size:1.3rem;letter-spacing:2px;margin:.4rem 0}
+footer{padding:1.5rem 14px 3rem;color:var(--muted);font-size:.85rem;text-align:center}
+footer a{color:var(--muted)}
+.ad{margin:1rem 0;min-height:100px;overflow:hidden;text-align:center}
+.disc{font-size:.85rem;color:var(--muted)}
+</style>
+</head>
+<body>
+<noscript>이 게임은 자바스크립트가 필요합니다. 브라우저에서 자바스크립트를 켜주세요.</noscript>
+<header>
+  <div><h1>🧊 큐브 세기 게임 - 데블스 플랜 시즌3 큐브 세기 온라인 연습·타임어택</h1>
+  <div class="sub">넷플릭스 데블스 플랜 시즌3에 나온 큐브 세기 규칙을 바탕으로 한 비공식 팬 게임 · 무료</div></div>
+  <button id="darkBtn" aria-label="다크 모드 전환">🌙</button>
+</header>
+<main>
+  <section id="game" class="card" aria-label="큐브 세기 게임">
+    <div class="tabs" role="tablist"><button id="tabP" class="on" role="tab">🎯 연습</button><button id="tabA" role="tab">⏱ 10문제 타임어택</button></div>
+    <div class="chips" id="chips">
+      <button data-d="0" class="on">쉬움<small>8~15개</small></button>
+      <button data-d="1">보통<small>15~30개</small></button>
+      <button data-d="2">어려움<small>30~50개</small></button>
+      <button data-d="3" style="display:none">🏆 랭킹전<small>3·4·3 혼합</small></button>
+    </div>
+    <div class="hud"><span id="hudL"></span><span id="timer" aria-label="경과 시간">0:00.0</span><span id="hudR"></span></div>
+    <div id="cvWrap">
+      <canvas id="cv" role="img" aria-label="아이소메트릭으로 쌓인 큐브 더미 그림. 큐브가 모두 몇 개인지 세어 보세요."></canvas>
+      <div id="veil"><b id="veilTitle"></b><p id="veilTxt"></p><div id="count"></div><button id="startBtn" class="primary">▶ 시작</button></div>
+    </div>
+    <div id="msg" aria-live="polite"></div>
+    <div id="ans" class="empty" aria-live="polite">?</div>
+    <div id="lockbar"><span id="lockTxt"></span><div id="lockBar"><div id="lockFill"></div></div></div>
+    <div id="pad" aria-label="숫자 키패드">
+      <button data-k="1">1</button><button data-k="2">2</button><button data-k="3">3</button>
+      <button data-k="4">4</button><button data-k="5">5</button><button data-k="6">6</button>
+      <button data-k="7">7</button><button data-k="8">8</button><button data-k="9">9</button>
+      <button data-k="b" aria-label="지우기">⌫</button><button data-k="0">0</button><button data-k="ok" class="go" aria-label="정답 제출">확인</button>
+    </div>
+    <div id="revealBox"><span id="revealTxt"></span></div>
+    <div class="tools" id="practiceTools">
+      <button id="giveBtn">👀 풀이 보기</button>
+      <button id="nextBtn" class="primary" style="display:none">다음 문제 ▶</button>
+      <label class="chk"><input type="checkbox" id="lockOpt"> 방송처럼 오답 시 20초 잠금</label>
+    </div>
+    <div class="ruleBox"><b class="t">📐 이 문제들의 약속 (정답이 하나로 정해져요)</b>
+      <ol>
+        <li>큐브는 공중에 떠 있지 않고, 속이 빈 곳도 없어요. 윗면이 보이면 그 아래는 바닥까지 큐브예요.</li>
+        <li>화면 아래쪽(가까운 쪽)으로 올수록 기둥이 같거나 낮아지는 계단 모양이라, 모든 기둥의 윗면이 보여요.</li>
+        <li>바닥 판 위의 회색 빈칸은 큐브가 없는 자리예요. 정답은 모든 기둥의 층수를 더한 값이에요.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="rank"></section>
+  <p class="sub" style="text-align:center">랭킹은 '🏆 랭킹전'(쉬움 3 + 보통 4 + 어려움 3문제)의 총 시간이에요. 오답 뒤 20초 잠금 시간도 포함돼요.</p>
+
+  <section class="card" id="mystats"><h2>📊 내 기록</h2>
+    <div class="stat"><div><b id="stSolved">0</b>연습 정답</div><div><b id="stStreak">0</b>최고 연속 정답</div><div><b id="stDays">0</b>연속 도전(일)</div><div><b id="stBest">-</b>랭킹전 최고</div></div>
+  </section>
+
+  <div class="ad"><ins class="adsbygoogle" style="display:block;min-height:100px" data-ad-client="ca-pub-8240152082486968" data-ad-format="auto" data-full-width-responsive="true"></ins></div>
+
+  <article>
+  <section class="card">
+    <h2>데블스 플랜 시즌3 큐브 세기 게임이란?</h2>
+    <p>큐브 세기는 넷플릭스 예능 '데블스 플랜: 데드 어게인'(데블스 플랜 시즌3)의 첫날 메인 매치 '양자택일' 안에 들어 있던 첫 번째 미니게임입니다. 방송에서는 쌓여 있는 큐브 그림이 공개되면 참가자들이 개수를 세어 각자 단말기에 입력했고, 틀린 답을 내면 20초 동안 답을 낼 수 없었습니다. 정해진 인원이 정답을 맞히면 게임이 끝나고, 먼저 맞힌 순서가 이후 게임에서 동점이 나왔을 때 누가 유리한지를 정하는 우선권 순위가 되었습니다.</p>
+    <p>이 사이트는 그 규칙을 바탕으로 누구나 혼자서 연습하고 기록에 도전할 수 있게 만든 비공식 팬 게임입니다. 방송에 나온 문제 그림을 옮긴 것이 아니라 모든 문제를 프로그램이 새로 만들며, 그래픽과 문구도 직접 제작했습니다. 넷플릭스와 데블스 플랜 제작진과는 아무 관계가 없습니다.</p>
+  </section>
+
+  <section class="card">
+    <h2>게임 방법</h2>
+    <ol>
+      <li><b>모드 고르기</b>: 연습은 시간 제한 없이 몇 문제든 풀 수 있고, 10문제 타임어택은 총 시간을 겨룹니다.</li>
+      <li><b>그림 보기</b>: 화면 속 큐브 더미를 보고 큐브가 모두 몇 개인지 셉니다. 눈에 보이는 큐브만이 아니라 윗면 아래에 가려진 큐브도 포함합니다.</li>
+      <li><b>숫자 입력</b>: 화면의 키패드(PC에서는 키보드 숫자와 Enter)로 개수를 입력하고 확인을 누릅니다.</li>
+      <li><b>오답이면 잠금</b>: 타임어택에서 틀리면 방송처럼 20초 동안 입력이 막힙니다. 시계는 계속 흐르므로 잠금 시간도 기록에 들어갑니다. 대신 그 시간에 그림을 다시 세어 볼 수 있습니다.</li>
+      <li><b>결과 공유</b>: 10문제를 모두 맞히면 총 시간, 오답 횟수, 문제별 결과 이모지 카드가 나오고 친구에게 공유할 수 있습니다.</li>
+    </ol>
+    <h3>모드와 난이도 구성</h3>
+    <p>난이도는 큐브 개수로 나뉩니다. 쉬움은 8~15개로 바닥 판이 3~4칸 정도이고, 보통은 15~30개, 어려움은 30~50개로 최대 6×6칸 판에 여섯 층까지 쌓입니다. 타임어택은 쉬움·보통·어려움을 따로 도전해 내 최고 기록을 쌓을 수 있고, '랭킹전'은 쉬움 3문제, 보통 4문제, 어려움 3문제를 순서대로 푸는 혼합 코스입니다. 공개 랭킹은 모두가 같은 구성으로 겨루도록 랭킹전 기록만 받습니다. 연습 모드에는 막힐 때 정답과 기둥별 높이를 보여 주는 '풀이 보기'가 있어서 틀린 이유를 확인하며 감을 익히기 좋습니다.</p>
+  </section>
+
+  <section class="card">
+    <h2>보이지 않는 큐브는 어떻게 추리할까</h2>
+    <p>큐브 더미 그림은 한쪽 모서리에서 내려다본 모습이라 높은 기둥 뒤에 가려진 면이 생깁니다. 그래서 이 사이트의 문제는 정답이 하나로 정해지도록 세 가지 약속을 지켜 만듭니다. 첫째, 큐브가 공중에 떠 있지 않아서 윗면이 보이는 기둥은 항상 바닥까지 큐브가 이어집니다. 둘째, 속이 빈 구멍이 없습니다. 셋째, 보는 쪽에 가까운 기둥일수록 같거나 낮은 계단 모양이라 모든 기둥의 윗면이 다른 기둥에 가려지지 않습니다. 이 약속 덕분에 각 칸의 윗면 위치만 읽어도 그 기둥의 높이가 정해집니다. 개발 과정에서는 작은 판의 모든 높이 조합을 그려 보고, 서로 다른 높이 조합이 똑같은 그림을 만들지 않는지 대조해 확인했습니다.</p>
+  </section>
+
+  <section class="card">
+    <h2>빨리 정확하게 세는 공략 팁</h2>
+    <ul>
+      <li><b>기둥 단위로 세기</b>: 칸마다 윗면을 찾고, 그 아래로 몇 층인지 읽어 모두 더합니다. 계단 모양이라 앞칸에서 한 단 올라갈 때마다 보이는 옆면 칸 수가 곧 높이 차이입니다.</li>
+      <li><b>높이별로 묶기</b>: 높이가 같은 기둥이 여럿이면 하나씩 더하지 말고 '3층짜리 4칸 = 12'처럼 곱셈으로 묶으세요.</li>
+      <li><b>층 단위로 세기</b>: 모양이 고르면 맨 아래층의 칸 수를 먼저 세고, 위로 갈수록 몇 칸이 줄어드는지 더해 가는 방법이 빠릅니다. 예를 들어 아래층부터 9, 4, 1칸이면 14개입니다.</li>
+      <li><b>뒤쪽부터 훑기</b>: 가장 높은 뒤쪽 기둥에서 시작해 앞쪽으로 내려오면 높이가 줄어드는 순서로 읽혀 실수가 줄어듭니다.</li>
+      <li><b>검산은 한 번만</b>: 타임어택에서 오답은 20초 손해라서, 한 문제를 평균 10초에 푼다면 오답 한 번이 두 문제 값입니다. 확신이 없으면 입력하기 전에 다른 방식(기둥 단위 ↔ 층 단위)으로 한 번 더 세어 보세요.</li>
+      <li><b>잠금 시간 활용</b>: 틀려서 막혔다면 그 20초가 가장 좋은 재검산 시간입니다. 숫자를 지우고 처음부터 다시 세지 말고, 어느 기둥에서 놓쳤는지부터 찾으세요.</li>
+      <li><b>키패드 손에 익히기</b>: 두 자리 숫자 입력이 잦으므로 PC에서는 키보드 숫자와 Enter로 입력하면 터치보다 빠릅니다.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>방송에서는 이렇게 쓰였어요</h2>
+    <p>데블스 플랜 시즌3은 2026년 11월 10일부터 24일까지 14부작으로 공개되었고, 참가자 16명이 합숙하며 매일 게임을 치르는 구성입니다. 큐브 세기가 속한 첫날 메인 매치 양자택일은 두 개의 선택지 중 하나를 고르는 일을 열 번 하는 사이에 미니게임 네 판이 끼어 있는 형식이었고, 그중 첫 미니게임이 이 게임입니다. 큐브 세기에서 정해진 우선권 순위는 이후 승점이 같을 때 순서를 가르는 데 쓰였기 때문에, 단순한 암산 대결이지만 뒤의 선택과 게임에까지 영향을 주었습니다. 이 사이트의 타임어택은 그 긴장감을 혼자서도 느낄 수 있도록 오답 20초 잠금과 '빨리 맞힐수록 앞선다'는 두 가지 규칙을 그대로 가져왔습니다.</p>
+    <h3>이 게임이 도움이 되는 점</h3>
+    <p>큐브 더미를 보고 개수를 세는 일은 공간 지각력과 암산, 그리고 숨은 부분을 추리하는 능력을 한꺼번에 쓰는 훈련입니다. 퍼즐을 좋아하는 사람은 짧은 시간에 집중력을 끌어올리는 워밍업으로, 학생은 입체도형의 부피와 쌓기나무 문제에 익숙해지는 연습으로 활용할 수 있습니다. 한 판이 길어야 몇 분이라 쉬는 시간에 가볍게 즐기기에도 좋습니다.</p>
+    <h3>업데이트와 운영 안내</h3>
+    <p>문제는 접속할 때마다 새로 생성되어 같은 문제가 반복되지 않습니다. 기록과 설정은 내 브라우저에만 저장되며, 랭킹에는 입력한 닉네임과 기록만 공개로 저장됩니다. 난이도 구성이나 모드는 이용자 반응을 보며 조정할 예정이며, 오류나 의견은 푸터의 문의 링크로 알려 주세요.</p>
+  </section>
+
+  <section class="card">
+    <h2>자주 묻는 질문</h2>
+    <details><summary>큐브 세기는 어떤 게임인가요?</summary><p>쌓여 있는 큐브 더미의 그림을 보고 큐브가 모두 몇 개인지 맞히는 암산 게임입니다. 눈에 보이는 면만 세면 안 되고, 윗면 아래에 숨어 있는 큐브까지 추리해서 더해야 합니다. 이 사이트는 넷플릭스 데블스 플랜 시즌3에 나온 큐브 세기 규칙을 바탕으로 만든 비공식 팬 게임입니다.</p></details>
+    <details><summary>방송에 나온 문제와 같은 문제인가요?</summary><p>아닙니다. 방송에 나온 문제 그림은 이 사이트와 관계가 없고, 여기 나오는 모든 문제는 접속할 때마다 프로그램이 새로 만든 것입니다. 방송 규칙 중 오답을 내면 20초 동안 답을 낼 수 없다는 점과 빨리 맞힐수록 앞선다는 점만 가져왔습니다.</p></details>
+    <details><summary>눈에 보이지 않는 큐브는 어떻게 세나요?</summary><p>이 사이트의 문제는 큐브가 공중에 떠 있지 않고 속이 비어 있지 않으며, 보는 쪽으로 올수록 낮아지는 계단 모양입니다. 그래서 모든 기둥의 윗면이 보이고, 윗면이 보이는 기둥은 바닥까지 큐브가 꽉 차 있다고 보면 됩니다. 기둥마다 층수를 세어 모두 더하면 정답입니다.</p></details>
+    <details><summary>오답 20초 잠금은 연습 모드에도 적용되나요?</summary><p>타임어택에서는 항상 적용되고, 잠금 시간도 총 기록에 포함됩니다. 연습 모드에서는 기본적으로 꺼져 있으며, 방송처럼 해 보고 싶으면 옵션을 켜면 됩니다.</p></details>
+    <details><summary>랭킹은 어떻게 매겨지나요?</summary><p>랭킹전 10문제를 모두 맞힌 총 시간이 짧을수록 상위입니다. 총 시간에는 오답 뒤 잠금 시간이 그대로 포함됩니다. 오늘, 이번 주, 전체 랭킹이 있고 같은 닉네임은 가장 좋은 기록만 표시됩니다.</p></details>
+    <details><summary>난이도별 큐브 개수는 어떻게 되나요?</summary><p>쉬움은 8개에서 15개, 보통은 15개에서 30개, 어려움은 30개에서 50개입니다. 어려울수록 바닥 판이 넓고 계단의 단 수가 많아져서 한 문제에 걸리는 시간도 길어집니다.</p></details>
+    <details><summary>정답이 하나로 정해지는 문제만 나오나요?</summary><p>네. 모든 기둥의 윗면이 가려지지 않도록 문제를 만들기 때문에 화면만 보고 추리한 개수가 하나로 정해집니다. 개발 중에는 작은 판의 모든 높이 조합을 대조해서 같은 그림이 서로 다른 정답을 갖지 않는지 점검했습니다.</p></details>
+    <details><summary>넷플릭스 공식 사이트인가요?</summary><p>아닙니다. 넷플릭스와 데블스 플랜 제작진과 관계없는 개인이 만든 비공식 팬 사이트입니다. 방송 화면, 로고, 출연자 사진은 사용하지 않았고 그래픽과 문구는 모두 직접 만들었습니다.</p></details>
+  </section>
+  </article>
+  <div class="ad"><ins class="adsbygoogle" style="display:block;min-height:100px" data-ad-client="ca-pub-8240152082486968" data-ad-format="auto" data-full-width-responsive="true"></ins></div>
+</main>
+<div style="max-width:640px;margin:0 auto;padding:0 14px"><div id="more"></div></div>
+<footer>
+  <p><a href="privacy.html">개인정보처리방침</a> · 문의: <a href="https://hoony8355.github.io/">hoony8355.github.io</a></p>
+  <p class="disc">넷플릭스·데블스 플랜과 무관한 비공식 팬 사이트이며, 상표는 각 권리자에게 있습니다. 모든 그래픽과 문제는 자체 제작·자동 생성입니다.</p>
+  <p>© 큐브 세기</p>
+</footer>
+
+<div class="modal" id="resModal"><div class="box"><div class="big">🧊</div><h2 style="margin:.2rem 0">10문제 완료!</h2>
+  <div class="stat"><div><b id="rTotal">-</b>총 시간</div><div><b id="rWrong">0</b>오답</div><div><b id="rAvg">-</b>문제당</div></div>
+  <div class="emo" id="rEmo"></div><p id="rNote" style="font-size:.92rem;margin:.3rem 0"></p><p id="rSub" style="font-size:.9rem;margin:.3rem 0;font-weight:600"></p>
+  <div id="resRankWrap"><div id="resRank"></div></div>
+  <button class="primary" id="shareBtn">📤 결과 공유</button> <button id="againBtn">다시 도전</button> <button id="closeRes">닫기</button></div></div>
+
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+var TEST=/[?&]_test=1/.test(location.search);
+var SITE=TEST?'_test':'cube-count';
+var SITE_URL='https://hoony8355.github.io/cube-count/';
+if(window.HubKit)HubKit.init({site:SITE,order:'asc',unit:'time',name:'큐브 세기'});
+
+/* ===== 문제 생성 엔진 ===== */
+var RANGES=[[8,15],[15,30],[30,50]],NAMES=['쉬움','보통','어려움','랭킹전'];
+var CFG=[{N:[3,4],H:4,cols:4,lv:2,rc:2},{N:[4,5],H:5,cols:6,lv:3,rc:3},{N:[5,6],H:6,cols:9,lv:3,rc:4}];
+var PLAN=[0,0,0,1,1,1,1,2,2,2];
+/* h[x][y] = 기둥 높이. 보는 쪽(x,y 증가)으로 갈수록 높이가 같거나 낮아지는 계단형 -> 모든 윗면이 보임 */
+function gen(d,R){
+ var c=CFG[d],lo=RANGES[d][0],hi=RANGES[d][1];
+ for(var tr=0;tr<400;tr++){
+  var N=c.N[0]+Math.floor(R()*(c.N[1]-c.N[0]+1)),Hm=c.H,target=lo+Math.floor(R()*(hi-lo+1)),h=[],tot=0,x,y;
+  for(x=0;x<N;x++){h.push([]);for(y=0;y<N;y++)h[x].push(0)}
+  while(tot<target){
+   var cand=[];
+   for(x=0;x<N;x++)for(y=0;y<N;y++){var cap=Math.min(x>0?h[x-1][y]:Hm,y>0?h[x][y-1]:Hm);if(h[x][y]<cap)cand.push([x,y])}
+   if(!cand.length)break;
+   var p=cand[Math.floor(R()*cand.length)];h[p[0]][p[1]]++;tot++;
+  }
+  if(tot!==target)continue;
+  var nz=0,mx=0,set={};
+  for(x=0;x<N;x++)for(y=0;y<N;y++){var v=h[x][y];if(v>0){nz++;set[v]=1}if(v>mx)mx=v}
+  var rn=0,cn=0;for(x=0;x<N;x++){if(h[x][0]>0)rn++;if(h[0][x]>0)cn++}
+  if(nz<c.cols||Object.keys(set).length<c.lv||rn<c.rc||cn<c.rc)continue;
+  if(R()<0.5){var t=[];for(x=0;x<N;x++){t.push([]);for(y=0;y<N;y++)t[x].push(h[y][x])}h=t}
+  return {h:h,N:N,Hm:mx,total:tot,d:d};
+ }
+ return null;
+}
+function seeded(seed){var a=seed>>>0;return function(){a=a+0x6D2B79F5|0;var t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+
+/* ===== 상태 ===== */
+var S={mode:'practice',diff:0,cur:null,input:'',lockUntil:0,busy:false,solved:false,qStart:0,qEnd:0,wrongQ:0,streak:0,run:null,lockOn:false,pSent:false,demo:null};
+var ST={};try{ST=JSON.parse(localStorage.cc_stats||'{}')}catch(e){}
+ST.solved=ST.solved||0;ST.bestStreak=ST.bestStreak||0;ST.days=ST.days||0;ST.last=ST.last||'';ST.best=ST.best||{};
+function save(){try{localStorage.cc_stats=JSON.stringify(ST)}catch(e){}}
+function kstDay(o){return new Date(Date.now()+324e5-(o||0)*864e5).toISOString().slice(0,10)}
+function markDay(){var t=kstDay();if(ST.last===t)return;ST.days=(ST.last===kstDay(1))?ST.days+1:1;ST.last=t;save()}
+function fmtT(s){s=Math.max(0,s);var m=Math.floor(s/60),r=s-m*60;return m+':'+(r<10?'0':'')+r.toFixed(1)}
+
+/* ===== 그리기 ===== */
+var cv=$('cv'),cx=cv.getContext('2d'),dpr=1;
+function fit(){var r=cv.getBoundingClientRect();dpr=Math.min(2.5,window.devicePixelRatio||1);cv.width=Math.max(10,Math.round(r.width*dpr));cv.height=Math.max(10,Math.round(r.height*dpr));draw()}
+function draw(){
+ var W=cv.width,HH=cv.height;cx.clearRect(0,0,W,HH);
+ var P=S.cur||S.demo;if(!P)return;
+ var dark=document.body.classList.contains('dark');
+ var N=P.N,Hm=P.Hm,m=Math.round(Math.min(W,HH)*0.05);
+ var s=Math.min((W-2*m)/(1.7321*N),(HH-2*m)/(Hm+N));
+ var ox=W/2,oy=m+(HH-2*m-(Hm+N)*s)/2+Hm*s;
+ function pt(X,Y,Z){return [ox+(X-Y)*0.8660254*s,oy+(X+Y)*0.5*s-Z*s]}
+ function poly(a,fill,stroke){cx.beginPath();for(var i=0;i<a.length;i++){var q=pt(a[i][0],a[i][1],a[i][2]);if(i)cx.lineTo(q[0],q[1]);else cx.moveTo(q[0],q[1])}cx.closePath();cx.fillStyle=fill;cx.fill();cx.strokeStyle=stroke;cx.stroke()}
+ cx.lineJoin='round';cx.lineWidth=Math.max(1,s*0.045);
+ var fa=dark?'#2b3544':'#e8eef6',fb=dark?'#344155':'#dbe4f0',fl=dark?'#52627a':'#b3c0d2',x,y,z;
+ for(x=0;x<N;x++)for(y=0;y<N;y++)poly([[x,y,0],[x+1,y,0],[x+1,y+1,0],[x,y+1,0]],((x+y)%2)?fa:fb,fl);
+ var list=[];
+ for(x=0;x<N;x++)for(y=0;y<N;y++)for(z=0;z<P.h[x][y];z++)list.push([x,y,z]);
+ list.sort(function(a,b){return (a[0]+a[1]+a[2])-(b[0]+b[1]+b[2])});
+ var ln='rgba(8,32,70,.62)';
+ for(var i=0;i<list.length;i++){var c=list[i];x=c[0];y=c[1];z=c[2];var L=Math.min(8,z*2.2);
+  poly([[x,y+1,z],[x+1,y+1,z],[x+1,y+1,z+1],[x,y+1,z+1]],'hsl(208 72% '+(52+L)+'%)',ln);
+  poly([[x+1,y,z],[x+1,y+1,z],[x+1,y+1,z+1],[x+1,y,z+1]],'hsl(212 70% '+(37+L)+'%)',ln);
+  poly([[x,y,z+1],[x+1,y,z+1],[x+1,y+1,z+1],[x,y+1,z+1]],'hsl(200 85% '+(74+L)+'%)',ln)}
+ if(S.cur&&(S.solved||S.gaveUp)){
+  cx.textAlign='center';cx.textBaseline='middle';cx.font='800 '+Math.round(s*0.52)+'px sans-serif';cx.lineWidth=Math.max(2,s*0.12);
+  for(x=0;x<N;x++)for(y=0;y<N;y++){var hv=P.h[x][y];if(hv<1)continue;var q=pt(x+.5,y+.5,hv);cx.strokeStyle='rgba(8,32,70,.9)';cx.strokeText(hv,q[0],q[1]);cx.fillStyle='#fff';cx.fillText(hv,q[0],q[1])}
+ }
+}
+window.addEventListener('resize',fit);
+if(window.ResizeObserver)new ResizeObserver(fit).observe(cv);
+
+/* ===== UI 보조 ===== */
+function setMsg(t,cls){var e=$('msg');e.textContent=t;e.className=cls||''}
+function showAns(){$('ans').textContent=S.input===''?'?':S.input;$('ans').classList.toggle('empty',S.input==='')}
+function locked(){return Date.now()<S.lockUntil}
+function updLock(){
+ var left=(S.lockUntil-Date.now())/1000,on=left>0;
+ $('lockbar').classList.toggle('on',on);$('pad').classList.toggle('locked',on);
+ if(on){$('lockTxt').textContent='🔒 오답! '+Math.ceil(left)+'초 뒤에 다시 입력할 수 있어요';$('lockFill').style.width=(left/20*100)+'%'}
+}
+function updTimer(){
+ var t=0;
+ if(S.mode==='attack'){if(S.run&&S.run.t0)t=((S.run.end||Date.now())-S.run.t0)/1000}
+ else if(S.cur){t=((S.solved||S.gaveUp?S.qEnd:Date.now())-S.qStart)/1000}
+ $('timer').textContent=fmtT(t);
+}
+function updHud(){
+ if(S.mode==='attack'){
+  var r=S.run;$('hudL').textContent=r&&r.t0?'문제 '+Math.min(10,r.idx+1)+' / 10':'문제 - / 10';
+  $('hudR').textContent='오답 '+(r?r.wrong:0);
+ }else{
+  $('hudL').textContent='연속 정답 '+S.streak+' · 최고 '+ST.bestStreak;
+  $('hudR').textContent='이번 문제 오답 '+S.wrongQ;
+ }
+}
+function renderStats(){
+ $('stSolved').textContent=ST.solved;$('stStreak').textContent=ST.bestStreak;$('stDays').textContent=ST.days;
+ var b=ST.best[3];$('stBest').textContent=b?fmtT(b):'-';
+}
+function renderChips(){
+ var el=$('chips').children;
+ for(var i=0;i<el.length;i++){el[i].classList.toggle('on',+el[i].dataset.d===S.diff);el[i].style.display=(S.mode==='practice'&&+el[i].dataset.d===3)?'none':''}
+ $('tabP').classList.toggle('on',S.mode==='practice');$('tabA').classList.toggle('on',S.mode==='attack');
+ $('practiceTools').style.display=S.mode==='practice'?'':'none';
+}
+
+/* ===== 진행 ===== */
+function newQuestion(){
+ var d=S.mode==='attack'?S.run.plan[S.run.idx]:S.diff;
+ var q=null,prev=S.cur&&S.cur.total;
+ for(var k=0;k<5;k++){q=gen(d,Math.random);if(q&&q.total!==prev)break}
+ S.cur=q;S.input='';S.solved=false;S.gaveUp=false;S.busy=false;S.qStart=Date.now();S.wrongQ=0;
+ $('veil').style.display='none';$('cvWrap').classList.remove('ok','bad');
+ $('nextBtn').style.display='none';$('revealBox').style.display='none';
+ showAns();draw();updHud();updTimer();
+ var P=q;setMsg('바닥 판 '+P.N+'×'+P.N+'칸 · 큐브는 모두 몇 개일까요?','');
+}
+function setupIdle(){
+ S.cur=null;S.run=null;S.input='';S.solved=false;S.gaveUp=false;S.busy=true;
+ S.demo=gen(S.diff===3?1:S.diff,seeded(12345+S.diff));
+ var rk=S.diff===3;
+ $('veilTitle').textContent=rk?'🏆 랭킹전 10문제 타임어택':'⏱ '+NAMES[S.diff]+' 10문제 타임어택';
+ $('veilTxt').textContent=rk?'쉬움 3 · 보통 4 · 어려움 3문제. 오답이면 20초 잠금, 기록은 랭킹에 올라가요.':NAMES[S.diff]+' 난이도 10문제. 오답이면 20초 잠금, 기록은 내 최고 기록으로 저장돼요.';
+ $('veil').style.display='flex';$('startBtn').style.display='';$('count').textContent='';
+ $('nextBtn').style.display='none';$('revealBox').style.display='none';
+ setMsg('시작 버튼을 누르면 타이머가 흘러요.','');showAns();draw();updHud();updTimer();
+}
+function setMode(m){
+ S.mode=m;S.lockUntil=0;S.run=null;
+ if(m==='attack'){S.diff=3}else if(S.diff>2){S.diff=0}
+ renderChips();updLock();
+ if(m==='practice'){S.demo=null;newQuestion()}else setupIdle();
+}
+function setDiff(d){
+ S.diff=d;S.lockUntil=0;renderChips();updLock();
+ if(S.mode==='practice'){S.streak=0;newQuestion()}else setupIdle();
+}
+function startRun(){
+ if(S.mode!=='attack'||S.run)return;
+ var plan=S.diff===3?PLAN.slice():Array(10).fill(S.diff);
+ S.run={plan:plan,idx:0,t0:0,end:0,wrong:0,recs:[],counting:true};
+ $('startBtn').style.display='none';
+ var go=function(){
+  var r=S.run;if(!r)return;r.counting=false;r.t0=Date.now();
+  if(window.HubKit)HubKit.hit('p');
+  newQuestion();
+ };
+ if(TEST){go();return}
+ var n=3;$('count').textContent=n;
+ var iv=setInterval(function(){
+  if(!S.run||S.mode!=='attack'){clearInterval(iv);return}
+  n--;if(n<=0){clearInterval(iv);$('count').textContent='';go()}else $('count').textContent=n;
+ },500);
+}
+function press(d){
+ if(!S.cur||S.busy||S.solved||S.gaveUp||locked())return;
+ if(S.mode==='attack'&&(!S.run||S.run.counting))return;
+ if(!S.pSent&&S.mode==='practice'){S.pSent=true;if(window.HubKit)HubKit.hit('p')}
+ if(S.input.length<2)S.input+=d;showAns();
+}
+function back(){if(S.busy||locked())return;S.input=S.input.slice(0,-1);showAns()}
+function submit(){
+ if(!S.cur||S.busy||S.solved||S.gaveUp||locked()||S.input==='')return;
+ var v=+S.input;
+ if(v===S.cur.total)correct();else wrong(v);
+}
+function wrong(v){
+ S.wrongQ++;S.input='';showAns();
+ var w=$('cvWrap');w.classList.remove('bad');void w.offsetWidth;w.classList.add('bad');
+ if(S.mode==='attack'){
+  S.run.wrong++;S.lockUntil=Date.now()+20000;setMsg('❌ '+v+'개가 아니에요. 20초 동안 입력할 수 없어요. 그 사이 다시 세어 보세요!','err');
+ }else{
+  S.streak=0;if(S.lockOn){S.lockUntil=Date.now()+20000;setMsg('❌ '+v+'개가 아니에요. 방송처럼 20초 잠금!','err')}else setMsg('❌ '+v+'개가 아니에요. 다시 세어 보세요.','err');
+ }
+ updLock();updHud();
+}
+function breakdown(P){
+ var a=[];for(var x=0;x<P.N;x++)for(var y=0;y<P.N;y++)if(P.h[x][y]>0)a.push(P.h[x][y]);
+ a.sort(function(p,q){return q-p});return a.join(' + ')+' = '+P.total;
+}
+function correct(){
+ var now=Date.now();
+ if(S.mode==='attack'){
+  var r=S.run;r.recs.push({t:(now-S.qStart)/1000,w:S.wrongQ});S.busy=true;
+  $('cvWrap').classList.add('ok');setMsg('⭕ 정답! '+S.cur.total+'개','ok');
+  if(r.idx>=9){r.end=now;finishRun();return}
+  r.idx++;updHud();
+  setTimeout(function(){if(S.run===r&&S.mode==='attack')newQuestion()},TEST?30:380);
+ }else{
+  S.solved=true;S.qEnd=now;S.streak++;ST.solved++;if(S.streak>ST.bestStreak)ST.bestStreak=S.streak;markDay();save();renderStats();
+  $('cvWrap').classList.add('ok');setMsg('⭕ 정답! '+S.cur.total+'개 · '+fmtT((now-S.qStart)/1000)+'초'+(S.wrongQ?' (오답 '+S.wrongQ+'번)':''),'ok');
+  $('revealTxt').textContent='기둥 높이를 큰 순서로 더하면 '+breakdown(S.cur);$('revealBox').style.display='';$('nextBtn').style.display='';
+  S.lockUntil=0;updLock();updHud();draw();
+ }
+}
+function giveUp(){
+ if(S.mode!=='practice'||!S.cur||S.solved||S.gaveUp)return;
+ S.gaveUp=true;S.qEnd=Date.now();S.streak=0;S.lockUntil=0;updLock();
+ setMsg('정답은 '+S.cur.total+'개였어요. 숫자는 기둥 하나의 높이예요.','');
+ $('revealTxt').textContent='기둥 높이를 큰 순서로 더하면 '+breakdown(S.cur);$('revealBox').style.display='';$('nextBtn').style.display='';
+ updHud();draw();
+}
+function nextQ(){if(S.mode==='practice')newQuestion()}
+
+/* ===== 결과 ===== */
+var resBoard=null;
+function finishRun(){
+ var r=S.run,total=Math.round((r.end-r.t0)/100)/10;updTimer();updHud();
+ ST.solved+=0;markDay();
+ var rk=S.diff===3,newBest=false;
+ if(!ST.best[S.diff]||total<ST.best[S.diff]){ST.best[S.diff]=total;newBest=true}
+ save();renderStats();if(window.HubKit)HubKit.hit('c');
+ var emo=r.recs.map(function(q){return q.w===0?'🟩':q.w===1?'🟨':'🟥'}).join('');
+ var lockT=r.wrong*20;
+ $('rTotal').textContent=fmtT(total);$('rWrong').textContent=r.wrong;$('rAvg').textContent=(total/10).toFixed(1)+'초';
+ $('rEmo').textContent=emo;
+ $('rNote').textContent=(r.wrong?'오답 '+r.wrong+'번으로 잠금 '+lockT+'초가 총 시간에 포함됐어요. ':'오답 없이 끝냈어요! ')+(newBest?'🎉 내 '+NAMES[S.diff]+' 최고 기록이에요.':'내 최고 기록은 '+fmtT(ST.best[S.diff])+'예요.');
+ var share='🧊 큐브 세기 '+(rk?'랭킹전':NAMES[S.diff]+' 타임어택')+' (데블스 플랜 시즌3 규칙 팬게임)\n⏱ '+fmtT(total)+' · 오답 '+r.wrong+'\n'+emo+'\n'+SITE_URL;
+ $('shareBtn').onclick=function(){if(window.HubKit)HubKit.share(share,$('shareBtn'));else prompt('복사해서 공유하세요',share)};
+ $('resRankWrap').style.display=rk?'':'none';
+ $('resModal').classList.add('show');
+ if(rk&&window.HubKit){
+  if(!resBoard)resBoard=HubKit.renderBoard($('resRank'),{title:'🏆 랭킹전 랭킹',top:10});
+  setTimeout(function(){
+   HubKit.submit(total,'오답'+r.wrong+(TEST?' test':'')).then(function(res){
+    if(res&&res.ok){$('rSub').textContent=res.skipped?'오늘 더 좋은 기록이 이미 등록돼 있어요.':'✅ '+res.nick+' 님의 기록이 랭킹에 등록됐어요!'}else{$('rSub').textContent='랭킹에 등록하지 않았어요.'}
+    if(window.__rk)__rk.refresh();if(resBoard)resBoard.refresh();
+   });
+  },700);
+ }else{$('rSub').textContent=rk?'':'이 난이도는 내 최고 기록으로만 저장돼요. 랭킹전에 도전해 보세요!'}
+ S.busy=true;
+}
+function closeRes(){$('resModal').classList.remove('show')}
+function again(){closeRes();S.run=null;S.lockUntil=0;updLock();setupIdle()}
+
+/* ===== 이벤트 ===== */
+$('tabP').onclick=function(){if(S.mode!=='practice')setMode('practice')};
+$('tabA').onclick=function(){if(S.mode!=='attack')setMode('attack')};
+$('chips').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;var d=+b.dataset.d;if(d!==S.diff)setDiff(d)});
+$('startBtn').onclick=startRun;
+$('pad').addEventListener('mousedown',function(e){e.preventDefault()});
+$('pad').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;var k=b.dataset.k;if(k==='b')back();else if(k==='ok')submit();else press(k)});
+$('nextBtn').onclick=nextQ;$('giveBtn').onclick=giveUp;
+$('lockOpt').onchange=function(){S.lockOn=this.checked;try{localStorage.cc_lock=this.checked?'1':'0'}catch(e){}};
+$('againBtn').onclick=again;$('closeRes').onclick=closeRes;
+document.addEventListener('keydown',function(e){
+ var t=e.target&&e.target.tagName;if(t==='INPUT'||t==='TEXTAREA'||t==='SELECT')return;
+ if($('resModal').classList.contains('show'))return;
+ if(e.key>='0'&&e.key<='9'){press(e.key)}
+ else if(e.key==='Backspace'){back();e.preventDefault()}
+ else if(e.key==='Enter'){if(S.mode==='practice'&&(S.solved||S.gaveUp)){nextQ();e.preventDefault()}else{var ae=document.activeElement;if(ae&&ae.tagName==='BUTTON'&&!ae.closest('#pad'))return;submit();e.preventDefault()}}
+});
+function theme(){var d=false;try{d=localStorage.cc_dark==='1'}catch(e){}document.body.classList.toggle('dark',d);$('darkBtn').textContent=d?'☀️':'🌙';draw()}
+$('darkBtn').onclick=function(){var d=document.body.classList.contains('dark');try{localStorage.cc_dark=d?'0':'1'}catch(e){}theme()};
+setInterval(function(){updTimer();updLock()},100);
+
+/* ===== 시작 ===== */
+try{S.lockOn=localStorage.cc_lock==='1'}catch(e){}$('lockOpt').checked=S.lockOn;
+theme();renderStats();renderChips();fit();newQuestion();
+if(window.HubKit){window.__rk=HubKit.renderBoard($('rank'),{title:'🏆 랭킹전 랭킹 (10문제 타임어택, 짧을수록 상위)',top:20});HubKit.moreGames($('more'))}
+try{(adsbygoogle=window.adsbygoogle||[]).push({});(adsbygoogle=window.adsbygoogle||[]).push({})}catch(e){}
+if(TEST)window.__cc={S:S,gen:gen,seeded:seeded,get answer(){return S.cur&&S.cur.total},ST:ST,PLAN:PLAN};
+})();
+</script>
+</body>
+</html>
